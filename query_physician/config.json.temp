@@ -1,0 +1,8 @@
+{
+    "es_server": "",
+    "es_user": "",
+    "es_password": "",
+    "npi_index": "npi-0.0.7",
+    "hospital_index": "hospital-0.0.3",
+    "taxonomy_index": "taxonomy-0.0.1"
+}

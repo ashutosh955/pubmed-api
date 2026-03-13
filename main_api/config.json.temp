@@ -1,0 +1,7 @@
+{
+    "es_server": "",
+    "es_user": "",
+    "es_password": "",
+    "cui_index": "concept-0.0.6",
+    "data_index": "clean-20230712"
+}

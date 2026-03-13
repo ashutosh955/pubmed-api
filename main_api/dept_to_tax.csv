@@ -1,0 +1,855 @@
+Grouping,Classification,Specialization,Extracted department key words
+,,Adult Congenital Heart Disease,Angiology
+,,Adult Congenital Heart Disease,Cardiology
+,,Adult Congenital Heart Disease,Cardiovascular
+,,Adult Congenital Heart Disease,Heart
+,,Adult Congenital Heart Disease,Cardiac
+,,Adult Congenital Heart Disease,Vascular
+,,Advanced Heart Failure and Transplant Cardiology,Angiology
+,,Advanced Heart Failure and Transplant Cardiology,Cardiology
+,,Advanced Heart Failure and Transplant Cardiology,Cardiovascular
+,,Advanced Heart Failure and Transplant Cardiology,Heart
+,,Advanced Heart Failure and Transplant Cardiology,Cardiac
+,,Advanced Heart Failure and Transplant Cardiology,Vascular
+,Allergy & Immunology,,Allergy
+,Allergy & Immunology,,Immunology
+,Anesthesiology,,Anesthesiology
+,Anesthesiology,,Pain
+,Anesthesiology,,Addiction
+,Anesthesiology,,Critical Care
+,Anesthesiology,,Palliative Medicine 
+,Anesthesiology,,Palliative Care
+,Anesthesiology,,Hospice Medicine
+,Anesthesiology,,Hospice Care
+Behavioral Health & Social Service Providers,,,Mental Health
+Behavioral Health & Social Service Providers,,,Psychological
+Behavioral Health & Social Service Providers,,,Psychology
+Behavioral Health & Social Service Providers,,,Psychosocial
+Behavioral Health & Social Service Providers,,,Cognitive
+Behavioral Health & Social Service Providers,,,Behavioral
+Behavioral Health & Social Service Providers,,,Psychotherapy
+Behavioral Health & Social Service Providers,,,Psychoanalysis
+Behavioral Health & Social Service Providers,,,Addiction
+Behavioral Health & Social Service Providers,,,Intellectual Disabilities
+Behavioral Health & Social Service Providers,,,Psychopathology
+Behavioral Health & Social Service Providers,,,Psychopharmacology
+Behavioral Health & Social Service Providers,,,Psychophysiology
+Behavioral Health & Social Service Providers,,,Sexology
+Behavioral Health & Social Service Providers,,,Psycholinguistics
+Behavioral Health & Social Service Providers,,,Neuropsychology
+Behavioral Health & Social Service Providers,,,Sex Education
+Behavioral Health & Social Service Providers,,,Sex Counseling
+Behavioral Health & Social Service Providers,,,Neuropharmacology
+Behavioral Health & Social Service Providers,,,Developmental Disabilities
+Behavioral Health & Social Service Providers,,,Mental illness
+Behavioral Health & Social Service Providers,,,Substance use
+Behavioral Health & Social Service Providers,,,Substance abuse
+Behavioral Health & Social Service Providers,,,Counseling
+Behavioral Health & Social Service Providers,,,Social Services
+Behavioral Health & Social Service Providers,,,Counselor
+Behavioral Health & Social Service Providers,,,Counseling
+Behavioral Health & Social Service Providers,,,Psychologist
+Behavioral Health & Social Service Providers,,,Neuropsychologist
+Behavioral Health & Social Service Providers,,,Behavior
+Behavioral Health & Social Service Providers,,,Marriage Therapy
+Behavioral Health & Social Service Providers,,,Marriage Counseling
+Behavioral Health & Social Service Providers,,,Family Therapy
+Behavioral Health & Social Service Providers,,,Family Counseling
+Behavioral Health & Social Service Providers,,,Clinical Child
+Behavioral Health & Social Service Providers,,,Clinical Child Adolescent
+Behavioral Health & Social Service Providers,,,Occupational therapy
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Cardiac Surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Cardiothoracic Surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Heart Surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Thoracic Surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Cardiovascular surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Cardiothoracic
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Lung surgery
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Surgery thorax
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Surgery chest
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Surgery esophagus
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Surgery mediastinum
+,Thoracic Surgery (Cardiothoracic Vascular Surgery),,Surgery diaphragm
+,,Clinical & Laboratory Immunology,Laboratory Immunology
+,,Clinical & Laboratory Immunology,Immunology
+,,Clinical Cardiac Electrophysiology,Angiology
+,,Clinical Cardiac Electrophysiology,Cardiology
+,,Clinical Cardiac Electrophysiology,Cardiovascular
+,,Clinical Cardiac Electrophysiology,Heart
+,,Clinical Cardiac Electrophysiology,Cardiac
+,,Clinical Cardiac Electrophysiology,Vascular
+,,Clinical Cardiac Electrophysiology,Echocardiography
+,,Clinical Cardiac Electrophysiology,Arrhythmia
+,Clinical Pharmacology,,Clinical Pharmacology
+,Clinical Pharmacology,,Medical Pharmacology
+,Colon & Rectal Surgery,,Rectal Surgery
+,Colon & Rectal Surgery,,Colon Surgery
+,Colon & Rectal Surgery,,Colorectal Surgery
+,Dermatology,,Dermatology
+,Dermatology,,Dermatological
+,Dermatology,,Dermatopathology
+,Dermatology,,Micrographic Surgery
+,Dermatology,,MOHS Surgery
+,Electrodiagnostic Medicine,,Electrodiagnostic
+,Emergency Medicine,,Emergency Medicine
+,Emergency Medicine,,Palliative Medicine
+,Emergency Medicine,,Palliative Care
+,Emergency Medicine,,Critical Care
+,Emergency Medicine,,Medical Toxicology
+,Emergency Medicine,,Emergency
+,Emergency Medicine,,Neurocritical Care
+,Emergency Medicine,,Undersea Medicine
+,Emergency Medicine,,Hyperbaric Medicine
+,,"Endocrinology, Diabetes & Metabolism",Endocrinology
+,,"Endocrinology, Diabetes & Metabolism",Diabetes
+,,"Endocrinology, Diabetes & Metabolism",Metabolism
+,,"Endocrinology, Diabetes & Metabolism",Endocrine
+,Family Medicine,,Addiction
+,Family Medicine,,Adolescent Medicine 
+,Family Medicine,,Adolescent Health
+,Family Medicine,,Young Adult Medicine
+,Family Medicine,,Bariatric Medicine
+,Family Medicine,,Bariatrics
+,Family Medicine,,Preventative Care
+,Family Medicine,,Preventative Medicine
+,Family Medicine,,Preventive Medicine
+,Family Medicine,,Preventive Care
+,Family Medicine,,General Practice
+,Family Medicine,,General Care
+,Family Medicine,,Primary Care
+,Family Medicine,,Geriatrics
+,Family Medicine,,Gerontology
+,Family Medicine,,Geriatric
+,Family Medicine,,Integrative Medicine
+,Family Medicine,,Adult Medicine
+,Family Medicine,,Family Practice
+,Family Medicine,,Geriatric Medicine 
+,Family Medicine,,Palliative Medicine 
+,Family Medicine,,Palliative Care
+,Family Medicine,,Hospice Medicine
+,Family Medicine,,Hospice Care
+,Family Medicine,,Sleep
+,Family Medicine,,Sports Medicine
+,Family Medicine,,General Medicine
+,Family Medicine,,Family medicine
+,Family Medicine,,Obesity Medicine
+,,Gastroenterology,Gastroenterology
+,,Gastroenterology,Hepatology
+,,Gastroenterology,Gastrointestinal
+,,Gastroenterology,Digestive
+,General Practice,,Addiction
+,General Practice,,Adolescent Medicine 
+,General Practice,,Adolescent Health
+,General Practice,,Young Adult Medicine
+,General Practice,,Bariatric Medicine
+,General Practice,,Bariatrics
+,General Practice,,Preventative Care
+,General Practice,,Preventative Medicine
+,General Practice,,Preventive Medicine
+,General Practice,,Preventive Care
+,General Practice,,General Practice
+,General Practice,,General Care
+,General Practice,,Primary Care
+,General Practice,,Geriatrics
+,General Practice,,Gerontology
+,General Practice,,Geriatric
+,General Practice,,Integrative Medicine
+,General Practice,,Adult Medicine
+,General Practice,,Family Practice
+,General Practice,,Geriatric Medicine 
+,General Practice,,Palliative Medicine 
+,General Practice,,Palliative Care
+,General Practice,,Hospice Medicine
+,General Practice,,Hospice Care
+,General Practice,,Sleep
+,General Practice,,Sports Medicine
+,General Practice,,General Medicine
+,General Practice,,Family medicine
+,General Practice,,Obesity Medicine
+,Surgery,,Surgery
+,Surgery,,Traumatology
+,Surgery,,General Surgery 
+,Surgery,,Vascular Surgery
+,Surgery,,Surgical Oncology 
+,Surgery,,Pediatric Surgery 
+,Surgery,,Hand Surgery
+,Surgery,,Critical Care Surgery
+,Surgery,,Transplant Surgery
+,Surgery,,Trauma Surgery
+,Surgery,,Pediatric Surgical
+,Surgery,,Surgical Traumatology
+,Surgery,,Bariatric surgery
+,,Gynecologic Oncology,Gynecological Oncology
+,,Gynecologic Oncology,Gynecologic Oncology
+,,Gynecologic Oncology,Gynecology
+,,Hematology ,Hematology 
+,,Hematology ,Transfusion Medicine
+,,Hematology ,Hematologic
+,,Hematology ,Hematological
+,,Hematology & Oncology,Oncology
+,,Hematology & Oncology,Cancer
+,,Hematology & Oncology,Malignancies
+,,Hematology & Oncology,Oncologic
+,,Hematology & Oncology,Oncological
+,,Hepatology,Gastroenterology
+,,Hepatology,Hepatology
+,,Hepatology,Gastrointestinal
+,,Hepatology,Digestive
+,Hospitalist,,Hospitalist
+,Hospitalist,,Hospital Medicine
+,Hospitalist,,Hospitalists
+,,Infectious Disease,Infectious Disease
+,,Infectious Disease,Infectious
+,,Infectious Disease,Bacteriology
+,,Infectious Disease,Microbiology
+,,Infectious Disease,Parasitology
+,,Infectious Disease,Virology
+,,Infectious Disease,Mycology
+,,Infectious Disease,Tropical medicine
+,,Infectious Disease,Communicable Disease
+,,Infectious Disease,Infective
+,,Infectious Disease,Infection
+,Integrative Medicine,,Integrative Medicine
+,Integrative Medicine,,Pain
+,Internal Medicine,,Addiction
+,Internal Medicine,,Adolescent Medicine 
+,Internal Medicine,,Adolescent Health
+,Internal Medicine,,Young Adult Medicine
+,Internal Medicine,,Bariatric Medicine
+,Internal Medicine,,Gerontology
+,Internal Medicine,,Geriatrics
+,Internal Medicine,,Geriatric
+,Internal Medicine,,Hospitalists
+,Internal Medicine,,Hospital Medicine
+,Internal Medicine,,Hospitalist
+,Internal Medicine,,Metabolic Medicine
+,Internal Medicine,,Bariatrics
+,Internal Medicine,,Bariatric
+,Internal Medicine,,Sleep
+,Internal Medicine,,Palliative Medicine
+,Internal Medicine,,Palliative Care
+,Internal Medicine,,Hospice Medicine
+,Internal Medicine,,Hospice Care
+,Internal Medicine,,Critical Care
+,Internal Medicine,,Internal Medicine
+,Internal Medicine,,Sports Medicine
+,Internal Medicine,,Magnetic Resonance Imaging
+,Internal Medicine,,Integrative Medicine
+,Internal Medicine,,Obesity Medicine
+,Internal Medicine,,Hypertension
+,Internal Medicine,,Medicine
+,,Interventional Cardiology,Angiology
+,,Interventional Cardiology,Cardiology
+,,Interventional Cardiology,Cardiovascular
+,,Interventional Cardiology,Heart
+,,Interventional Cardiology,Cardiac
+,,Interventional Cardiology,Vascular
+,,Vascular & Interventional Radiology,Interventional
+,,Vascular & Interventional Radiology,Interventional Pain
+,,Vascular & Interventional Radiology,Interventional Radiology
+,,Vascular & Interventional Radiology,Radiology
+,,Vascular & Interventional Radiology,endovascular neuroradiology
+,,Vascular & Interventional Radiology,endovascular radiology
+,,Vascular & Interventional Radiology,vascular neuroradiology
+,,Vascular & Interventional Radiology,vascular radiology
+,,Vascular & Interventional Radiology,interventional neurology
+,,Vascular & Interventional Radiology,Neurointerventional radiology
+,,Vascular & Interventional Radiology,interventional neuroradiology
+,,Vascular & Interventional Radiology,Neurointervention
+,,Vascular & Interventional Radiology,interventional surgery
+,,Vascular & Interventional Radiology,image guided
+,,Maternal & Fetal Medicine,Maternal
+,,Maternal & Fetal Medicine,Obstetrics
+,,Maternal & Fetal Medicine,Gynecology
+,,Maternal & Fetal Medicine,Obstetric
+,,Maternal & Fetal Medicine,Gynecological
+,,Maternal & Fetal Medicine,Pregnancy
+,,Maternal & Fetal Medicine,Fetal
+,,Maternal & Fetal Medicine,Maternity
+,,Maternal & Fetal Medicine,Prenatal
+,,Maternal & Fetal Medicine,Perinatology
+,,Maternal & Fetal Medicine,Perinatal
+,,Maternal & Fetal Medicine,Obstetrical
+,,Maternal & Fetal Medicine,Gynecologic
+,,Maternal & Fetal Medicine,Gynaecology
+,,Maternal & Fetal Medicine,Gynaecologic
+,,Maternal & Fetal Medicine,Gynaecological
+,,Maternal & Fetal Medicine,Women's Health
+,Medical Genetics,,Medical Genomics
+,Medical Genetics,,Medical Genetics
+,Medical Genetics,,Genetic Pathology
+,Medical Genetics,,Clinical Genetics
+,Medical Genetics,,Clinical Genomics
+,Medical Genetics,,Clinical Cytogenetics
+,Medical Genetics,,Clinical Molecular
+,Medical Genetics,,Molecular Medicine
+,Medical Genetics,,Genomic Medicine
+,Medical Genetics,,Genetic Medicine
+,Medical Genetics,,Precision Medicine
+,Medical Genetics,,Laboratory Genetics
+,Medical Genetics,,Laboratory Genomics
+,Medical Genetics,,Laboratory Genetic
+,Medical Genetics,,Laboratory Genomic
+,Medical Genetics,,Laboratory Medicine
+,,Medical Oncology,Oncology
+,,Medical Oncology,Cancer
+,,Medical Oncology,Malignancies
+,,Medical Oncology,Oncologic
+,,Medical Oncology,Oncological
+,,Nephrology,Nephrology
+,,Nephrology,Kidney
+,,Nephrology,Renal
+,,Nephrology,Nephrological
+,,Nephrology,Nephrologic
+,Neurological Surgery,,Neurological Surgery
+,Neurological Surgery,,Neurologic Surgery
+,Neurological Surgery,,Neurosurgery
+,Neurological Surgery,,Neurocritical Care
+,Neurological Surgery,,interventional neurology
+,Neurological Surgery,,Neurointerventional
+,Neurological Surgery,,Interventional neuroradiology
+,Neurological Surgery,,Neurovascular Surgery
+,Neurological Surgery,,Neurologic Surgery
+,Neurological Surgery,,Neuro Surgery
+,Neurological Surgery,,Endovascular neuroradiology
+,Neurological Surgery,,Surgical neuroradiology
+,Neurological Surgery,,Neuro interventional
+,Neurological Surgery,,Spine
+,Neurological Surgery,,Spinal
+,Neurological Surgery,,Brain surgery
+,Neurological Surgery,,Surgery Nervous System
+,Neuromusculoskeletal Medicine & OMM,,Neuromuscular
+,Neuromusculoskeletal Medicine & OMM,,Osteopathic Medicine 
+,Neuromusculoskeletal Medicine & OMM,,Neuromusculoskeletal
+,"Neuromusculoskeletal Medicine, Sports Medicine",,Neuromuscular
+,"Neuromusculoskeletal Medicine, Sports Medicine",,Osteopathic Medicine 
+,"Neuromusculoskeletal Medicine, Sports Medicine",,Sports Medicine
+,"Neuromusculoskeletal Medicine, Sports Medicine",,Neuromusculoskeletal
+,Psychiatry & Neurology,,Neuroophthalmology
+,Psychiatry & Neurology,,Neuro ophthalmology
+,Psychiatry & Neurology,,Brain Injury
+,Psychiatry & Neurology,,Clinical Neurophysiology
+,Psychiatry & Neurology,,Epilepsy 
+,Psychiatry & Neurology,,Neurocritical Care
+,Psychiatry & Neurology,,Neurodevelopmental
+,Psychiatry & Neurology,,Neuromuscular
+,Psychiatry & Neurology,,Pain
+,Psychiatry & Neurology,,Sleep
+,Psychiatry & Neurology,,Addiction
+,Psychiatry & Neurology,,Neuroimaging
+,Psychiatry & Neurology,,Psychosomatic Medicine
+,Psychiatry & Neurology,,Nervous System
+,Psychiatry & Neurology,,Neurology
+,Psychiatry & Neurology,,Neurological
+,Psychiatry & Neurology,,Neurologic
+,Psychiatry & Neurology,,Neuroradiology
+,Psychiatry & Neurology,,Neurointerventional
+,Psychiatry & Neurology,,Psychiatry
+,Psychiatry & Neurology,,Psychiatric
+,Psychiatry & Neurology,,Psychogeriatrics
+,Psychiatry & Neurology,,Neuropsychiatry
+,Psychiatry & Neurology,,Psychoanalysis
+,Psychiatry & Neurology,,Autism
+,Psychiatry & Neurology,,Neuropharmacology
+,Psychiatry & Neurology,,Substance use
+,Psychiatry & Neurology,,Substance abuse
+,Psychiatry & Neurology,,Psychopharmacology
+,Psychiatry & Neurology,,Psychopathology
+,Psychiatry & Neurology,,Psychophysiology
+,Psychiatry & Neurology,,Psychotherapy
+,Psychiatry & Neurology,,Psychoanalysis
+,Psychiatry & Neurology,,Mental Health
+,Psychiatry & Neurology,,Cognitive
+,Nuclear Medicine,,Nuclear Medicine
+,Nuclear Medicine,,Radiology
+,Nuclear Medicine,,Atomic Medicine
+,Nuclear Medicine,,Nuclear Cardiology
+,Nuclear Medicine,,Nuclear Imaging
+,Nuclear Medicine,,Nuclear Therapy
+,Obstetrics & Gynecology,,Family Planning
+,Obstetrics & Gynecology,,Infertility
+,Obstetrics & Gynecology,,Female Pelvic
+,Obstetrics & Gynecology,,Women's Pelvic
+,Obstetrics & Gynecology,,Pelvic Medicine
+,Obstetrics & Gynecology,,Pelvic Reconstructive
+,Obstetrics & Gynecology,,Pelvic Surgery
+,Obstetrics & Gynecology,,Urogynaecology
+,Obstetrics & Gynecology,,Urogynecology
+,Obstetrics & Gynecology,,Maternal
+,Obstetrics & Gynecology,,Obstetrics
+,Obstetrics & Gynecology,,Gynecology
+,Obstetrics & Gynecology,,Obstetric
+,Obstetrics & Gynecology,,Gynecological
+,Obstetrics & Gynecology,,Pregnancy
+,Obstetrics & Gynecology,,Fetal
+,Obstetrics & Gynecology,,Maternity
+,Obstetrics & Gynecology,,Prenatal
+,Obstetrics & Gynecology,,Perinatology
+,Obstetrics & Gynecology,,Perinatal
+,Obstetrics & Gynecology,,Obstetrical
+,Obstetrics & Gynecology,,Gynecologic
+,Obstetrics & Gynecology,,Reproductive
+,Obstetrics & Gynecology,,Gynaecology
+,Obstetrics & Gynecology,,Gynaecologic
+,Obstetrics & Gynecology,,Gynaecological
+,Obstetrics & Gynecology,,Women's Health
+,Ophthalmology,,Ophthalmic
+,Ophthalmology,,Oculoplastic
+,Ophthalmology,,Orbital
+,Ophthalmology,,Ophthalmology
+,Ophthalmology,,Eye
+,Ophthalmology,,Visual
+,Ophthalmology,,Retina
+,Ophthalmology,,Retinal
+,Ophthalmology,,Ophthalmological
+,Ophthalmology,,Glaucoma
+,Ophthalmology,,Ocular
+,Ophthalmology,,Cornea
+,Ophthalmology,,Strabismus
+,Ophthalmology,,Strabism
+,Ophthalmology,,Ophthalmologic
+,Ophthalmology,,Vision
+,Ophthalmology,,Uveitis
+,Ophthalmology,,Neuroophthalmology
+,Ophthalmology,,Neuro ophthalmology
+,Oral & Maxillofacial Surgery,,Oral Surgery
+,Oral & Maxillofacial Surgery,,Maxillofacial Surgery
+,Oral & Maxillofacial Surgery,,Facial Reconstructive Surgery
+,Oral & Maxillofacial Surgery,,Facial Plastic Surgery
+,Oral & Maxillofacial Surgery,,Head Neck Surgery
+,Oral & Maxillofacial Surgery,,Orthognathic Surgery
+,Oral & Maxillofacial Surgery,,Craniofacial surgery
+,Orthopaedic Surgery,,Orthopedics
+,Orthopaedic Surgery,,Orthopaedics
+,Orthopaedic Surgery,,Orthopaedic
+,Orthopaedic Surgery,,Orthopedic
+,Orthopaedic Surgery,,Hand
+,Orthopaedic Surgery,,Sports Medicine
+,Orthopaedic Surgery,,Spinal
+,Orthopaedic Surgery,,Spine
+,Orthopaedic Surgery,,Hip
+,Orthopaedic Surgery,,Knee
+,Orthopaedic Surgery,,Shoulder
+,Orthopaedic Surgery,,Elbow
+,Orthopaedic Surgery,,Ankle
+,Orthopaedic Surgery,,Foot
+,Orthopaedic Surgery,,Trauma Surgery
+,Orthopaedic Surgery,,Traumatology
+,Orthopaedic Surgery,,Orthopedic Trauma
+,Orthopaedic Surgery,,Orthopaedic Trauma
+,Orthopaedic Surgery,,Osteology
+,Otolaryngology,,Head Neck Surgery
+,Otolaryngology,,Plastic Surgery Head Neck
+,Otolaryngology,,Facial Plastic Reconstructive Surgery
+,Otolaryngology,,Facial Plastic Surgery
+,Otolaryngology,,Laryngology
+,Otolaryngology,,Otolaryngology
+,Otolaryngology,,Neurotology
+,Otolaryngology,,Otoneurology
+,Otolaryngology,,Neuro Otology
+,Otolaryngology,,Otology
+,Otolaryngology,,Facial Reconstructive Surgery
+,Otolaryngology,,Sleep Medicine
+,Otolaryngology,,Ear nose throat
+,Otolaryngology,,Otorhinolaryngology
+,Otolaryngology,,Otologic
+,Otolaryngology,,Otorhinolaryngologic
+,Otolaryngology,,Otolaryngologic
+,Otolaryngology,,ENT
+,Otolaryngology,,Otolaryngic Allergy
+,Otolaryngology,,Otolaryngologic Allergy
+,Otolaryngology,,Otorhinolaryngologic Allergy
+,Pain Medicine,,Pain
+,Pain Medicine,,Anesthesiology
+,Pathology,,Pathology
+,Pathology,,Cytopathology
+,Pathology,,Neuropathology
+,Pathology,,Laboratory Medicine
+,Pathology,,Blood Banking
+,Pathology,,Transfusion Medicine
+,Pathology,,Dermatopathology 
+,Pathology,,Hematopathology 
+,Pathology,,Molecular Diagnostics
+,Pathology,,Neuropathology
+,Pathology,,Medical Microbiology
+,Pathology,,Immunopathology
+,Pathology,,Cytology
+,Pathology,,Clinical Informatics 
+,Pathology,,Hematology
+,,Pediatric Allergy/Immunology,Allergy
+,,Pediatric Allergy/Immunology,Immunology
+,,Pediatric Cardiology,Angiology
+,,Pediatric Cardiology,Cardiology
+,,Pediatric Cardiology,Cardiovascular
+,,Pediatric Cardiology,Heart
+,,Pediatric Cardiology,Cardiac
+,,Pediatric Cardiology,Vascular
+,,Pediatric Endocrinology,Endocrinology
+,,Pediatric Endocrinology,Diabetes
+,,Pediatric Endocrinology,Metabolism
+,,Pediatric Endocrinology,Endocrine
+,,Pediatric Gastroenterology,Gastroenterology
+,,Pediatric Gastroenterology,Hepatology
+,,Pediatric Gastroenterology,Gastrointestinal
+,,Pediatric Gastroenterology,Digestive
+,,Pediatric Hematology-Oncology,Oncology
+,,Pediatric Hematology-Oncology,Cancer
+,,Pediatric Hematology-Oncology,Malignancies
+,,Pediatric Hematology-Oncology,Oncologic
+,,Pediatric Hematology-Oncology,Oncological
+,,Pediatric Infectious Diseases,Infectious Disease
+,,Pediatric Infectious Diseases,Infectious
+,,Pediatric Infectious Diseases,Bacteriology
+,,Pediatric Infectious Diseases,Microbiology
+,,Pediatric Infectious Diseases,Parasitology
+,,Pediatric Infectious Diseases,Virology
+,,Pediatric Infectious Diseases,Mycology
+,,Pediatric Infectious Diseases,Tropical medicine
+,,Pediatric Infectious Diseases,Communicable Disease
+,,Pediatric Infectious Diseases,Infective
+,,Pediatric Infectious Diseases,Infection
+,,Pediatric Nephrology,Nephrology
+,,Pediatric Nephrology,Kidney
+,,Pediatric Nephrology,Renal
+,,Pediatric Nephrology,Nephrological
+,,Pediatric Nephrology,Nephrologic
+,,Pediatric Pulmonology,Lung
+,,Pediatric Pulmonology,Pneumology
+,,Pediatric Pulmonology,Pneumonology
+,,Pediatric Pulmonology,Pulmonology
+,,Pediatric Pulmonology,Respiratory
+,,Pediatric Pulmonology,Lung
+,,Pediatric Pulmonology,Pulmonary
+,,Pediatric Pulmonology,Pulmologist
+,,Pediatric Pulmonology,Pulmologic
+,,Pediatric Pulmonology,Pulmology
+,,Pediatric Rheumatology,Rheumatology
+,,Pediatric Rheumatology,Collagen Diseases
+,,Pediatric Rheumatology,Rheumatism
+,,Pediatric Rheumatology,Rheumatic
+,,Pediatric Rheumatology,Rheumatical
+,,Pediatric Rheumatology,Rheumatologic
+,,Pediatric Rheumatology,Rheumatological
+,,Pediatric Rheumatology,Autoimmune
+,,Pediatric Rheumatology,Collagen diseases
+,,Pediatric Rheumatology,Connective tissue
+,,Pediatric Rheumatology,Musculoskeletal 
+,,Pediatric Rheumatology,Arthritis
+,,Pediatric Transplant Hepatology,Gastroenterology
+,,Pediatric Transplant Hepatology,Hepatology
+,,Pediatric Transplant Hepatology,Gastrointestinal
+,,Pediatric Transplant Hepatology,Digestive
+,Pediatrics,,Adolescent Medicine
+,Pediatrics,,Young Adult Medicine
+,Pediatrics,,Pediatrics 
+,Pediatrics,,Bariatric Medicine
+,Pediatrics,,Bariatrics
+,Pediatrics,,Pediatric
+,Pediatrics,,Hospitalist
+,Pediatrics,,Perinatal
+,Pediatrics,,Neonatal
+,Pediatrics,,Hospital Medicine
+,Pediatrics,,Hospitalists
+,Pediatrics,,Obesity Medicine
+,Pediatrics,,Sleep
+,Pediatrics,,Neurodevelopmental
+,Pediatrics,,Neonatology
+,Pediatrics,,Perinatology
+,Pediatrics,,Child Abuse
+,Pediatrics,,Developmental Behavioral
+,Pediatrics,,Palliative Medicine 
+,Pediatrics,,Palliative Care
+,Pediatrics,,Hospice Medicine
+,Pediatrics,,Hospice Care
+,Pediatrics,,Medical Toxicology 
+,Pediatrics,,Pediatric Cardiology
+,Pediatrics,,Pediatric Critical Care
+,Pediatrics,,Pediatric Endocrinology
+,Pediatrics,,Pediatric Gastroenterology
+,Pediatrics,,Pediatric Hematology Oncology
+,Pediatrics,,Pediatric Oncology 
+,Pediatrics,,Pediatric Hematology
+,Pediatrics,,Pediatric Hospital Medicine 
+,Pediatrics,,Pediatric Infectious Diseases
+,Pediatrics,,Pediatric Nephrology
+,Pediatrics,,Pediatric Pulmonology
+,Pediatrics,,Pediatric Pulmonary
+,Pediatrics,,Pediatric Rheumatology
+,Pediatrics,,Pediatric Rheumatic
+,Pediatrics,,Pediatric Transplant Hepatology
+,Pediatrics,,Pediatric Hepatology
+,Pediatrics,,Sports Medicine
+,Pediatrics,,Clinical Laboratory Immunology
+,Pediatrics,,Pediatric Allergy Immunology
+,Pediatrics,,Pediatric Allergy
+,Pediatrics,,Pediatric Immunology
+,Pediatrics,,Newborn Medicine
+,Pediatrics,,Child
+,Pediatrics,,Infant
+,Phlebology,,Phlebology
+,Phlebology,,Vein
+,Physical Medicine & Rehabilitation,,Physical Medicine Rehabilitation
+,Physical Medicine & Rehabilitation,,Neurologic Rehabilitation
+,Physical Medicine & Rehabilitation,,Neurological Rehabilitation
+,Physical Medicine & Rehabilitation,,Neurorehabilitation
+,Physical Medicine & Rehabilitation,,Brain Injury
+,Physical Medicine & Rehabilitation,,Neuromuscular
+,Physical Medicine & Rehabilitation,,Stroke Rehabilitation
+,Physical Medicine & Rehabilitation,,Cerebrovascular Rehabilitation
+,Physical Medicine & Rehabilitation,,Pediatric Rehabilitation
+,Physical Medicine & Rehabilitation,,Spinal Cord Injury
+,Physical Medicine & Rehabilitation,,Sports Medicine
+,Physical Medicine & Rehabilitation,,Physical Therapy
+,Physical Medicine & Rehabilitation,,Physiatrics
+,Physical Medicine & Rehabilitation,,Physiatry
+,Plastic Surgery,,Plastic Surgery
+,Plastic Surgery,,Reconstructive Surgery
+,Plastic Surgery,,Head Neck Surgery
+,Plastic Surgery,,Hand Surgery
+,Plastic Surgery,,Oculoplastic
+,Plastic Surgery,,Ophthalmic Plastic
+,Plastic Surgery,,Ophthalmic reconstructive 
+,Plastic Surgery,,Cosmetic Surgery
+,Plastic Surgery,,Esthetic Surgery
+,Plastic Surgery,,Aesthetic surgery
+,Plastic Surgery,,Craniofacial surgery
+,Preventive Medicine,,Aerospace Medicine 
+,Preventive Medicine,,Aviation medicine
+,Preventive Medicine,,Space medicine
+,Preventive Medicine,,Community Medicine
+,Preventive Medicine,,Preventive
+,Preventive Medicine,,Preventative
+,Preventive Medicine,,Environmental Health
+,Preventive Medicine,,Environmental Medicine
+,Preventive Medicine,,Occupational Medicine
+,Preventive Medicine,,Industrial Medicine
+,Preventive Medicine,,Occupational Diseases
+,Preventive Medicine,,Occupational Health
+,Preventive Medicine,,Public Health
+,Preventive Medicine,,Preventive Medicine
+,Preventive Medicine,,Clinical Informatics 
+,Preventive Medicine,,Medical Toxicology 
+,Preventive Medicine,,Undersea and Hyperbaric Medicine
+,Preventive Medicine,,Undersea Medicine
+,Preventive Medicine,,Hyperbaric Medicine
+,Preventive Medicine,,Community Medicine
+,Preventive Medicine,,Community Health
+,Preventive Medicine,,Epidemiology
+,Preventive Medicine,,Pharmacoepidemiology
+,Preventive Medicine,,Sports Medicine
+,,Pulmonary Disease,Lung
+,,Pulmonary Disease,Pneumology
+,,Pulmonary Disease,Pneumonology
+,,Pulmonary Disease,Pulmonology
+,,Pulmonary Disease,Respiratory
+,,Pulmonary Disease,Lung
+,,Pulmonary Disease,Pulmonary
+,,Pulmonary Disease,Pulmologist
+,,Pulmonary Disease,Pulmologic
+,,Pulmonary Disease,Pulmology
+,,Radiation Oncology,Radiation Oncology
+,,Radiation Oncology,Radiology
+,,Radiation Oncology,Radiologic
+,,Radiation Oncology,Radiological
+,Radiology,,Radiology
+,Radiology,,Nuclear Medicine
+,Radiology,,Radiation Oncology
+,Radiology,,Medical Physics
+,Radiology,,Neuroradiology 
+,Radiology,,Atomic Medicine
+,Radiology,,Radiologic
+,Radiology,,Radiological
+,Radiology,,Atomic Medicine
+,Radiology,,Nuclear Cardiology
+,Radiology,,Nuclear Imaging
+,Radiology,,Nuclear Therapy
+,,Reproductive Endocrinology,Andrology
+,,Reproductive Endocrinology,Reproductive
+,,Reproductive Endocrinology,Infertility
+,,Reproductive Endocrinology,Gynaecology
+,,Reproductive Endocrinology,Gynaecologic
+,,Reproductive Endocrinology,Gynaecological
+,,Reproductive Endocrinology,Obstetrical
+,,Reproductive Endocrinology,Gynecologic
+,,Reproductive Endocrinology,Family Planning
+,,Reproductive Endocrinology,Obstetrics
+,,Reproductive Endocrinology,Gynecology
+,,Reproductive Endocrinology,Obstetric
+,,Reproductive Endocrinology,Gynecological
+,,Reproductive Endocrinology,Pregnancy
+,,Reproductive Endocrinology,Women's Health
+,,Reproductive Endocrinology,Endocrinology
+,,Reproductive Endocrinology,Endocrine
+,,Rheumatology,Rheumatology
+,,Rheumatology,Collagen Diseases
+,,Rheumatology,Rheumatism
+,,Rheumatology,Rheumatic
+,,Rheumatology,Rheumatical
+,,Rheumatology,Rheumatologic
+,,Rheumatology,Rheumatological
+,,Rheumatology,Autoimmune
+,,Rheumatology,Collagen diseases
+,,Rheumatology,Connective tissue
+,,Rheumatology,Musculoskeletal 
+,,Rheumatology,Arthritis
+,,Sports Medicine,Sports Medicine
+,,Sports Medicine,Sport Medicine
+,,Surgical Oncology,Surgical Oncology
+,,Surgical Oncology,General Surgery 
+,,Surgical Oncology,Cancer surgery
+,,Transplant Hepatology,Gastroenterology
+,,Transplant Hepatology,Hepatology
+,,Transplant Hepatology,Gastrointestinal
+,,Transplant Hepatology,Digestive
+,Transplant Surgery,,Transplant Surgery
+,Transplant Surgery,,Transplant
+,Transplant Surgery,,General Surgery 
+,Urology,,Urology
+,Urology,,Urologic
+,Urology,,Urological
+,Urology,,Urogynaecology
+,Urology,,Urogynecology
+,Urology,,Urogynecology
+,Urology,,Pelvic Reconstructive
+,Urology,,Pelvic Surgery
+,Urology,,Genitourinary
+,Urology,,Bladder
+,Urology,,Kidney
+,Urology,,Prostate
+,Urology,,Reproductive
+,Urology,,andrology
+,Urology,,Infertility
+,Urology,,urogenital
+,,Vascular Surgery,Vascular Surgery
+,,Vascular Surgery,Endovascular Surgery
+,,Vascular Surgery,General Surgery 
+,Chiropractor,,Chiropractor
+,Chiropractor,,Rehabilitation
+,Chiropractor,,Thermography
+,Chiropractor,,Chiropractic
+,Chiropractor,,Occupational Health
+,Dentist,,Dental
+,Dentist,,Dentist
+,Dentist,,Endodontics
+,Dentist,,Oral
+,Dentist,,Orofacial
+,Dentist,,Orthodontics
+,Dentist,,Dentistry
+,Dentist,,Periodontics
+,Dentist,,Prosthodontics
+,Dentist,,Dentofacial
+,Dentist,,Maxillofacial
+,Oral Medicinist,,Dental
+,Oral Medicinist,,Dentist
+,Oral Medicinist,,Oral
+Dietary & Nutritional Service Providers,,,Nutrition
+Dietary & Nutritional Service Providers,,,Nutritionist
+Dietary & Nutritional Service Providers,,,Dietitian
+Dietary & Nutritional Service Providers,,,Dietary
+Dietary & Nutritional Service Providers,,,Dietetic
+Dietary & Nutritional Service Providers,,,Nutritional
+Dietary & Nutritional Service Providers,,,Obesity
+Dietary & Nutritional Service Providers,,,Weight Management
+Dietary & Nutritional Service Providers,,,Dietetics
+Dietary & Nutritional Service Providers,,,Metabolic
+Emergency Medical Service Providers,,,Emergency Medical
+Emergency Medical Service Providers,,,Emergency Response
+Emergency Medical Service Providers,,,Medical Emergencies
+Emergency Medical Service Providers,,,Paramedic
+Emergency Medical Service Providers,,,EMT
+Emergency Medical Service Providers,,,Ambulance
+Emergency Medical Service Providers,,,emergency squad
+Emergency Medical Service Providers,,,Emergency Services
+Emergency Medical Service Providers,,,Emergency Service
+Emergency Medical Service Providers,,,FAST squad
+Emergency Medical Service Providers,,,EMS
+Emergency Medical Service Providers,,,Paramedics
+Emergency Medical Service Providers,,,Emergency responder
+Emergency Medical Service Providers,,,Emergency Technician
+Emergency Medical Service Providers,,,Paramedicine
+Eye and Vision Services Providers,,,Optometrist
+Eye and Vision Services Providers,,,Optometry
+Eye and Vision Services Providers,,,Corneal
+Eye and Vision Services Providers,,,Vision
+Eye and Vision Services Providers,,,Contact Management
+Eye and Vision Services Providers,,,Optometrists
+Eye and Vision Services Providers,,,Eye
+Eye and Vision Services Providers,,,Neuro-optometry
+Eye and Vision Services Providers,,,contact lenses
+Eye and Vision Services Providers,,,Contact Lens
+Eye and Vision Services Providers,,,Visual
+Eye and Vision Services Providers,,,glasses
+Eye and Vision Services Providers,,,optical
+Eye and Vision Services Providers,,,orthoptics
+Eye and Vision Services Providers,,,optics
+Eye and Vision Services Providers,,,eyeglass
+Eye and Vision Services Providers,,,Optometric
+Eye and Vision Services Providers,,,Ocularist
+Eye and Vision Services Providers,,,Ophthalmic
+Eye and Vision Services Providers,,,Optician
+Eye and Vision Services Providers,,,Orthoptist
+,Pharmacist,,Pharmacist
+,Pharmacist,,Pharmacy
+,Pharmacist,,Pharmaceutical
+,Pharmacist,,Pharmacotherapy
+,Pharmacist,,Pharmacoeconomic
+,Pharmacist,,Drug therapy
+,Pharmacist,,Biopharmaceuticals
+,Pharmacist,,clinical trials
+,Pharmacist,,clinical trial
+,Pharmacist,,Pharmaceuticals
+,Pharmacist,,Biopharmaceutical
+,Registered Nurse,,Nurses
+,Registered Nurse,,Nurse
+,Registered Nurse,,Nursing
+,Registered Nurse,,Midwife
+,Registered Nurse,,Midwifery
+Physician Assistants & Advanced Practice Nursing Providers,,,Nurses
+Physician Assistants & Advanced Practice Nursing Providers,,,Nurse
+Physician Assistants & Advanced Practice Nursing Providers,,,Nursing
+Physician Assistants & Advanced Practice Nursing Providers,,,Midwife
+Physician Assistants & Advanced Practice Nursing Providers,,,Midwifery
+Physician Assistants & Advanced Practice Nursing Providers,,,Physician Assistant
+Physician Assistants & Advanced Practice Nursing Providers,,,Physician Assistants
+,Podiatrist,,Foot
+,Podiatrist,,Feet
+,Podiatrist,,Podiatric
+,Podiatrist,,Podiatrist
+,Podiatrist,,Podiatry
+,Podiatrist,,Podiatrists
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Developmental Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Rehabilitative
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Kinesiotherapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Massage Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Dance Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Art Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Anaplastology
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Music Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Restorative
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Occupational Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,orthotic 
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Orthotist
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Pedorthist
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,pedorthic
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Mastectomy Fitter
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,breast prostheses
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,mastectomy prostheses
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Ergonomics
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Rehabilitation
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Neurorehabilitation
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Prosthetist
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Pulmonary Function
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Recreation Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Respiratory Therapy
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Pulmonary Diagnostics
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,kinesiology
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,therapeutic exercise
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,prosthetics
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,exercise physiology
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,biomechanics
+"Respiratory, Developmental, Rehabilitative and Restorative Service Providers",,,Respiratory Care
+"Speech, Language and Hearing Service Providers",,,Audiologist
+"Speech, Language and Hearing Service Providers",,,Audiology
+"Speech, Language and Hearing Service Providers",,,Hearing
+"Speech, Language and Hearing Service Providers",,,Speech
+"Speech, Language and Hearing Service Providers",,,Language
